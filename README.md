@@ -9,6 +9,8 @@ The focus of this codebase is on the _code generation_ stage of the transpiler.
 Further development was paused to pursue an [interpreter](https://github.com/mnikander/interpreter) instead, which implements a [lambda language](https://github.com/mnikander/lambda).
 The hope is that the interpreter and this transpiler can be merged into a single codebase in the future, so that users can select whether they want to do direct evaluation or want to generate C++ code.
 
+**Status**: Discontinued in March 2025
+
 ## Getting Started
 
 ```bash
