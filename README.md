@@ -15,6 +15,7 @@ The hope is that the interpreter and this transpiler can be merged into a single
 sudo apt install nodejs npm g++ cmake libgtest-dev
 git clone git@github.com:mnikander/transpiler.git
 cd transpiler/
+npm install      # get dependencies
 npm run setup    # the 'setup' target ensures the 'out/' and 'out/artifacts/' directories are created
 npm run build    # build the transpiler and its C++ library
 npm run test     # run the transpiler unit tests
